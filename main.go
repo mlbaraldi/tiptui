@@ -242,6 +242,7 @@ func main() {
 		flag.Usage()
 		os.Exit(2)
 	}
+	os.Stdout.WriteString("\x1b[2J\x1b[3J\x1b[H")
 	p := tea.NewProgram(newModel(strings.ToLower(*lang)))
 	if _, err := p.Run(); err != nil {
 		fmt.Fprintln(os.Stderr, err)
