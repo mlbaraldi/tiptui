@@ -2,6 +2,8 @@
 
 Um widget de terminal em Go que mostra o relógio (HH:MM:SS) com dígitos em gradiente e, uma vez por hora, uma dica curta de programação ou design de sistemas, feito para viver num pequeno painel no canto do tmux.
 
+![tiptui — tela da aplicação](tiptui.png)
+
 ## Funcionalidades
 
 - Relógio ao vivo `HH:MM:SS` com cada dígito em uma cor (paleta inspirada em Tokyo Night).
