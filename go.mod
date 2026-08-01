@@ -1,4 +1,4 @@
-module mytui
+module tiptui
 
 go 1.26.5
 
